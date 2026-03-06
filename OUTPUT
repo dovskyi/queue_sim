@@ -1,0 +1,124 @@
+Minute 1:
+Minute 2:
+Minute 3: Customer 1 walked in. Service time 4 minutes.
+Minute 4:
+Minute 5:
+Minute 6:
+Minute 7: Customer 2 walked in. Service time 4 minutes. Customer 1 has left. Waiting time 4 minutes. Servicing customer 2 now.
+Minute 8:
+Minute 9:
+Minute 10:
+Minute 11: Customer 3 walked in. Service time 4 minutes.
+Minute 12: Customer 2 has left. Waiting time 5 minutes. Servicing customer 3 now.
+Minute 13: Customer 4 walked in. Service time 2 minutes.
+Minute 14:
+Minute 15:
+Minute 16:
+Minute 17: Customer 3 has left. Waiting time 6 minutes. Servicing customer 4 now.
+Minute 18: Customer 5 walked in. Service time 1 minutes.
+Minute 19:
+Minute 20: Customer 4 has left. Waiting time 7 minutes. Servicing customer 5 now.
+Minute 21:
+Minute 22: Customer 6 walked in. Service time 2 minutes. Customer 5 has left. Waiting time 4 minutes. Servicing customer 6 now.
+Minute 23:
+Minute 24:
+Minute 25: Customer 7 walked in. Service time 3 minutes. Customer 6 has left. Waiting time 3 minutes. Servicing customer 7 now.
+Minute 26:
+Minute 27: Customer 8 walked in. Service time 4 minutes.
+Minute 28:
+Minute 29: Customer 7 has left. Waiting time 4 minutes. Servicing customer 8 now.
+Minute 30:
+Minute 31: Customer 9 walked in. Service time 2 minutes.
+Minute 32:
+Minute 33:
+Minute 34: Customer 8 has left. Waiting time 7 minutes. Servicing customer 9 now.
+Minute 35:
+Minute 36: Customer 10 walked in. Service time 1 minutes.
+Minute 37: Customer 9 has left. Waiting time 6 minutes. Servicing customer 10 now.
+Minute 38: Customer 11 walked in. Service time 3 minutes.
+Minute 39: Customer 10 has left. Waiting time 3 minutes. Servicing customer 11 now.
+Minute 40:
+Minute 41:
+Minute 42:
+Minute 43: Customer 12 walked in. Service time 2 minutes. Customer 11 has left. Waiting time 5 minutes. Servicing customer 12 now.
+Minute 44:
+Minute 45: Customer 13 walked in. Service time 1 minutes.
+Minute 46: Customer 12 has left. Waiting time 3 minutes. Servicing customer 13 now.
+Minute 47:
+Minute 48: Customer 13 has left. Waiting time 3 minutes.
+Minute 49:
+Minute 50: Customer 14 walked in. Service time 3 minutes.
+Minute 51:
+Minute 52: Customer 15 walked in. Service time 3 minutes.
+Minute 53: Customer 14 has left. Waiting time 3 minutes. Servicing customer 15 now.
+Minute 54:
+Minute 55:
+Minute 56:
+Minute 57: Customer 16 walked in. Service time 2 minutes. Customer 15 has left. Waiting time 5 minutes. Servicing customer 16 now.
+Minute 58:
+Minute 59:
+Minute 60: Customer 17 walked in. Service time 3 minutes. Customer 16 has left. Waiting time 3 minutes. Servicing customer 17 now.
+Minute 61:
+Minute 62: Customer 18 walked in. Service time 4 minutes.
+Minute 63:
+Minute 64: Customer 17 has left. Waiting time 4 minutes. Servicing customer 18 now.
+Minute 65: Customer 19 walked in. Service time 1 minutes.
+Minute 66:
+Minute 67: Customer 20 walked in. Service time 1 minutes.
+Minute 68:
+Minute 69: Customer 18 has left. Waiting time 7 minutes. Servicing customer 19 now.
+Minute 70: Customer 21 walked in. Service time 4 minutes.
+Minute 71: Customer 19 has left. Waiting time 6 minutes. Servicing customer 20 now.
+Minute 72:
+Minute 73: Customer 20 has left. Waiting time 6 minutes. Servicing customer 21 now.
+Minute 74: Customer 22 walked in. Service time 3 minutes.
+Minute 75:
+Minute 76:
+Minute 77: Customer 23 walked in. Service time 3 minutes.
+Minute 78: Customer 21 has left. Waiting time 8 minutes. Servicing customer 22 now.
+Minute 79:
+Minute 80: Customer 24 walked in. Service time 4 minutes.
+Minute 81:
+Minute 82: Customer 25 walked in. Service time 1 minutes. Customer 22 has left. Waiting time 8 minutes. Servicing customer 23 now.
+Minute 83:
+Minute 84:
+Minute 85:
+Minute 86: Customer 23 has left. Waiting time 9 minutes. Servicing customer 24 now.
+Minute 87: Customer 26 walked in. Service time 1 minutes.
+Minute 88:
+Minute 89:
+Minute 90:
+Minute 91: Customer 27 walked in. Service time 3 minutes. Customer 24 has left. Waiting time 11 minutes. Servicing customer 25 now.
+Minute 92:
+Minute 93: Customer 25 has left. Waiting time 11 minutes. Servicing customer 26 now.
+Minute 94: Customer 28 walked in. Service time 4 minutes.
+Minute 95: Customer 26 has left. Waiting time 8 minutes. Servicing customer 27 now.
+Minute 96:
+Minute 97:
+Minute 98: Customer 29 walked in. Service time 1 minutes.
+Minute 99: Customer 27 has left. Waiting time 8 minutes. Servicing customer 28 now.
+Minute 100:
+Minute 101: Customer 30 walked in. Service time 3 minutes.
+Minute 102:
+Minute 103:
+Minute 104: Customer 28 has left. Waiting time 10 minutes. Servicing customer 29 now.
+Minute 105:
+Minute 106: Customer 31 walked in. Service time 2 minutes. Customer 29 has left. Waiting time 8 minutes. Servicing customer 30 now.
+Minute 107:
+Minute 108:
+Minute 109:
+Minute 110: Customer 30 has left. Waiting time 9 minutes. Servicing customer 31 now.
+Minute 111: Customer 32 walked in. Service time 1 minutes.
+Minute 112:
+Minute 113: Customer 31 has left. Waiting time 7 minutes. Servicing customer 32 now.
+Minute 114:
+Minute 115: Customer 32 has left. Waiting time 4 minutes.
+Minute 116: Customer 33 walked in. Service time 1 minutes.
+Minute 117: Customer 33 has left. Waiting time 1 minutes.
+Minute 118: Customer 34 walked in. Service time 1 minutes.
+Minute 119: Customer 34 has left. Waiting time 1 minutes.
+Minute 120: Customer 35 walked in. Service time 1 minutes.
+
+Simulation has ended
+Max line size: 3
+Max customer wait time: 11
